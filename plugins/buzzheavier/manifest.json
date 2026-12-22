@@ -1,0 +1,24 @@
+{
+  "id": "buzzheavier",
+  "name": "Buzzheavier",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "buzzheavier.com",
+    "bzzhr.co",
+    "bzzhr.to",
+    "fuckingfast.net"
+  ],
+  "allowedAuthDomains": [],
+  "authMethods": [
+    "none"
+  ],
+  "credentialBinding": {
+    "mode": "none"
+  },
+  "capabilities": [
+    "direct_download",
+    "anonymous_download"
+  ],
+  "sha256": "0dfd14a461c29ae51bbcf9909b66e7edb740568dd94f64ca6600485b06e329a9"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "xunlei",
+  "name": "Xunlei",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "pan.xunlei.com",
+    "api-pan.xunlei.com",
+    "xluser-ssl.xunlei.com"
+  ],
+  "allowedAuthDomains": [
+    "api-pan.xunlei.com",
+    "xluser-ssl.xunlei.com"
+  ],
+  "authMethods": [
+    "token"
+  ],
+  "credentialBinding": {
+    "mode": "bearer"
+  },
+  "capabilities": [
+    "share_browse",
+    "temp_staging",
+    "auto_cleanup_staging"
+  ],
+  "sha256": "f500a04442c07d398c1282d5b4c2b231038a9b9a9f8cacab934d309ce4ccd50b"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "uc",
+  "name": "Uc",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "drive.uc.cn",
+    "fast.uc.cn",
+    "pc-api.uc.cn",
+    "api.open.uc.cn",
+    "pds.uc.cn"
+  ],
+  "allowedAuthDomains": [
+    "drive.uc.cn",
+    "fast.uc.cn",
+    "pc-api.uc.cn",
+    "pds.uc.cn"
+  ],
+  "authMethods": [
+    "qr",
+    "token"
+  ],
+  "credentialBinding": {
+    "mode": "cookie",
+    "protectedCookieNames": [
+      "__pus",
+      "__puus"
+    ]
+  },
+  "capabilities": [
+    "direct_download",
+    "share_browse",
+    "temp_staging",
+    "auto_cleanup_staging"
+  ],
+  "sha256": "cf925424f385b1d81089a9f25eefb8a358ba59f7680f4c9d2c8c485add651226"
+}

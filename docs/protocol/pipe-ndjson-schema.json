@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://loomistudio.dev/schemas/loomi-dl-pipe-ndjson-v1.json",
+  "title": "loomi-dl pipe NDJSON Protocol v1",
+  "description": "One UTF-8 JSON message per line over stdin/stdout.",
+  "oneOf": [
+    { "$ref": "#/$defs/Request" },
+    { "$ref": "#/$defs/SuccessResponse" },
+    { "$ref": "#/$defs/ErrorResponse" },
+    { "$ref": "#/$defs/Event" }
+  ],
+  "$defs": {
+    "HandoffContext": {
+      "type": "object",
+      "properties": {
+        "cookies": { "type": "string" },
+        "userAgent": { "type": "string" },
+        "creditKey": { "type": "string" },
+        "extraHeaders": { "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+    "CaptchaSubmitPayload": {
+      "allOf": [{ "$ref": "#/$defs/HandoffContext" }],
+      "required": ["challengeId"],
+      "anyOf": [{ "required": ["code"] }, { "required": ["cookies"] }, { "required": ["creditKey"] }, { "required": ["directUrl"] }],
+      "properties": {
+        "challengeId": { "type": "string" },
+        "code": { "type": "string" },
+        "directUrl": { "type": "string", "format": "uri" }
+      }
+    },
+    "CaptchaChallengeView": {
+      "type": "object",
+      "required": ["challengeId", "taskId", "generation", "providerId", "imageBase64", "expiresAt"],
+      "properties": {
+        "challengeId": { "type": "string" },
+        "taskId": { "type": "string" },
+        "generation": { "type": "integer", "minimum": 0 },
+        "providerId": { "type": "string" },
+        "imageBase64": { "type": "string" },
+        "expiresAt": { "type": "string", "format": "date-time" },
+        "challengeType": { "enum": ["image_code", "browser_handoff", null] },
+        "challengeUrl": { "type": ["string", "null"], "format": "uri" },
+        "acceptedHandoffModes": { "type": ["array", "null"], "items": { "enum": ["cookies", "direct_url", "credit_key"] } },
+        "hint": { "type": ["string", "null"] }
+      }
+    },
+    "Request": {
+      "allOf": [
+        {
+          "if": { "properties": { "method": { "const": "share.open" } } },
+          "then": { "properties": { "params": { "properties": { "handoff": { "$ref": "#/$defs/HandoffContext" } } } } }
+        },
+        {
+          "if": { "properties": { "method": { "const": "captcha.submit" } } },
+          "then": { "required": ["params"], "properties": { "params": { "$ref": "#/$defs/CaptchaSubmitPayload" } } }
+        }
+      ],
+      "type": "object",
+      "required": ["id", "method"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "method": {
+          "type": "string",
+          "enum": [
+            "ping",
+            "shutdown",
+            "detect",
+            "tasks.create",
+            "tasks.list",
+            "tasks.get",
+            "tasks.pause",
+            "tasks.resume",
+            "tasks.cancel",
+            "tasks.remove",
+            "tasks.confirm_staging",
+            "tasks.switch_account",
+            "stream.inspect",
+            "bt.inspect",
+            "bt.inspect_close",
+            "bt.update_files",
+            "bt.stop_seeding",
+            "settings.get",
+            "settings.update",
+            "plugins.list",
+            "plugins.install",
+            "plugins.reload",
+            "plugins.set_enabled",
+            "plugins.rollback",
+            "plugins.uninstall",
+            "plugins.check_updates",
+            "plugins.update",
+            "share.open",
+            "share.list_dir",
+            "share.close",
+            "accounts.list",
+            "accounts.login_qr_start",
+            "accounts.login_qr_poll",
+            "accounts.login_token",
+            "accounts.login_oauth_start",
+            "accounts.login_oauth_poll",
+            "accounts.login_oauth_finish",
+            "accounts.login_cancel",
+            "accounts.check",
+            "accounts.set_default",
+            "accounts.set_staging_policy",
+            "accounts.remove",
+            "staging.list",
+            "staging.acknowledge",
+            "captcha.list",
+            "captcha.submit",
+            "captcha.refresh",
+            "captcha.cancel"
+          ]
+        },
+        "params": { "type": "object", "default": {} }
+      }
+    },
+    "SuccessResponse": {
+      "type": "object",
+      "required": ["id", "ok", "data"],
+      "properties": {
+        "id": { "type": "string" },
+        "ok": { "const": true },
+        "data": {}
+      }
+    },
+    "ErrorDetail": {
+      "type": "object",
+      "required": ["code", "exitCode", "message", "retryable"],
+      "properties": {
+        "code": { "type": "string" },
+        "exitCode": { "type": "integer", "minimum": 0, "maximum": 130 },
+        "message": { "type": "string" },
+        "retryable": { "type": "boolean" },
+        "details": { "type": "object" }
+      }
+    },
+    "ErrorResponse": {
+      "type": "object",
+      "required": ["id", "ok", "error"],
+      "properties": {
+        "id": { "type": "string" },
+        "ok": { "const": false },
+        "error": { "$ref": "#/$defs/ErrorDetail" }
+      }
+    },
+    "Event": {
+      "if": { "properties": { "event": { "const": "captcha_required" } } },
+      "then": { "properties": { "data": { "$ref": "#/$defs/CaptchaChallengeView" } } },
+      "type": "object",
+      "required": ["event", "data"],
+      "properties": {
+        "event": {
+          "type": "string",
+          "enum": [
+            "ready",
+            "progress",
+            "task_updated",
+            "list_progress",
+            "staging_notice",
+            "captcha_required",
+            "auth_session_updated"
+          ]
+        },
+        "data": { "type": "object" }
+      }
+    }
+  }
+}

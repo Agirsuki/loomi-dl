@@ -1,0 +1,25 @@
+{
+  "id": "mega",
+  "name": "Mega",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "mega.nz",
+    "mega.co.nz",
+    "mega.io",
+    "g.api.mega.co.nz"
+  ],
+  "allowedAuthDomains": [],
+  "authMethods": [
+    "none"
+  ],
+  "credentialBinding": {
+    "mode": "none"
+  },
+  "capabilities": [
+    "share_browse",
+    "anonymous_download",
+    "host_aes_ctr_decrypt"
+  ],
+  "sha256": "fb54e9d3c2dbbaaa645a0a5720b2983c28af2cf18040742063cc7992e92cb5c7"
+}

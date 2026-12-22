@@ -1,0 +1,100 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/loomi-dl-core",
+    "crates/loomi-dl-plugin",
+    "crates/loomi-dl-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+authors = ["Loomi Studio"]
+repository = "https://github.com/Agirsuki/loomi-dl"
+homepage = "https://github.com/Agirsuki/loomi-dl"
+description = "Independent pluggable multi-protocol & netdisk download engine"
+readme = "README.md"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+debug = "line-tables-only"
+strip = "none"
+
+[workspace.dependencies]
+loomi-dl-core = { path = "crates/loomi-dl-core" }
+loomi-dl-plugin = { path = "crates/loomi-dl-plugin" }
+
+tokio = { version = "1.54.2", features = ["full"] }
+tokio-util = { version = "0.7.20", features = ["io"] }
+tokio-stream = { version = "0.1.19", features = ["sync"] }
+futures-util = "0.3.34"
+async-trait = "0.1.92"
+
+fs4 = { version = "1.1.1", default-features = false, features = ["sync"] }
+dirs = "7.0.0"
+
+rusqlite = { version = "0.44.0", default-features = false, features = ["cache", "bundled", "backup", "functions"] }
+
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls-no-provider", "http2", "charset", "system-proxy", "json", "form", "query", "stream", "gzip", "deflate", "brotli", "socks"] }
+rustls = { version = "0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+psl = "2.1.282"
+url = "2.5.9"
+bytes = "1.12.2"
+
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography",
+    "Win32_System_JobObjects",
+    "Win32_System_Memory",
+    "Win32_System_Threading",
+] }
+keyring = "4.2.0"
+blake3 = "1.8.9"
+aes = "0.9.4"
+ctr = "0.10.1"
+cbc = { version = "0.2.1", features = ["alloc", "block-padding", "zeroize"] }
+aes-gcm = { version = "0.11.1", features = ["aes", "alloc", "getrandom", "zeroize"] }
+hmac = "0.13.0"
+k256 = { version = "0.14.0", default-features = false, features = ["ecdsa", "arithmetic"] }
+sha2 = "0.11.3"
+md-5 = "0.11.0"
+sha1 = "0.11.0"
+ring = "0.17.14"
+semver = "1.0.28"
+subtle = "2.6.1"
+zeroize = { version = "1.9.2", features = ["derive"] }
+base64 = { version = "0.23.1", default-features = false, features = ["std"] }
+encoding_rs = "0.8.44"
+hex = "0.4.3"
+rand = "0.10.5"
+
+m3u8-rs = "6.0.1"
+dash-mpd-core = { version = "0.1.1", default-features = false }
+
+librqbit = { version = "9.1.0", default-features = false }
+librqbit-core = { version = "9.1.0", default-features = false, features = ["sha1-crypto-hash"] }
+librqbit-sha1-wrapper = { version = "9.1.0", default-features = false, features = ["sha1-crypto-hash"] }
+
+rquickjs = { version = "0.15.0", default-features = false, features = ["std", "futures", "loader", "macro"] }
+zip = { version = "9.10.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+clap = { version = "4.6.10", features = ["derive", "env"] }
+axum = "0.8.9"
+utoipa = { version = "6.0.0", features = ["axum_extras", "chrono"] }
+qrcode = { version = "0.15.0", default-features = false, features = ["std"] }
+png = "0.18.1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+uuid = { version = "1.29.3", features = ["v4", "serde"] }
+chrono = { version = "0.4.46", features = ["serde"] }
+regex = "1.13.2"
+dashmap = "6.2.1"
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+
+wiremock = "0.6.5"
+tempfile = "3.27.0"

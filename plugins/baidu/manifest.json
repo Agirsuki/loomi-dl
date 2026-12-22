@@ -1,0 +1,42 @@
+{
+  "id": "baidu",
+  "name": "Baidu Netdisk",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "pan.baidu.com",
+    "yun.baidu.com",
+    "passport.baidu.com",
+    "pcs.baidu.com",
+    "d.pcs.baidu.com",
+    "c.pcs.baidu.com",
+    "baidupcs.com"
+  ],
+  "allowedAuthDomains": [
+    "pan.baidu.com",
+    "yun.baidu.com",
+    "pcs.baidu.com",
+    "d.pcs.baidu.com",
+    "c.pcs.baidu.com",
+    "baidupcs.com"
+  ],
+  "authMethods": [
+    "qr",
+    "token"
+  ],
+  "credentialBinding": {
+    "mode": "cookie",
+    "protectedCookieNames": [
+      "BDUSS",
+      "STOKEN"
+    ]
+  },
+  "capabilities": [
+    "share_browse",
+    "direct_download",
+    "temp_staging",
+    "captcha_challenge",
+    "retained_manual"
+  ],
+  "sha256": "86b6a57c16d1fe172d4cf897fef6ebbe205877da959ff06370a1a2fae24c66ed"
+}

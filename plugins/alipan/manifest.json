@@ -1,0 +1,36 @@
+{
+  "id": "alipan",
+  "name": "Alipan",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "alipan.com",
+    "www.alipan.com",
+    "aliyundrive.com",
+    "www.aliyundrive.com",
+    "api.aliyundrive.com",
+    "api.alipan.com",
+    "auth.aliyundrive.com",
+    "auth.alipan.com",
+    "passport.aliyundrive.com"
+  ],
+  "allowedAuthDomains": [
+    "api.aliyundrive.com",
+    "api.alipan.com",
+    "auth.aliyundrive.com",
+    "auth.alipan.com"
+  ],
+  "authMethods": [
+    "qr",
+    "token"
+  ],
+  "credentialBinding": {
+    "mode": "bearer"
+  },
+  "capabilities": [
+    "share_browse",
+    "temp_staging",
+    "auto_cleanup_staging"
+  ],
+  "sha256": "9efccb6e94fa4590ef3f72348a8e27c2beab6a93b2eb745a5f355f37d959ed6b"
+}

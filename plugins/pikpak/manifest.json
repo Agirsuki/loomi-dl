@@ -1,0 +1,35 @@
+{
+  "id": "pikpak",
+  "name": "PikPak",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "mypikpak.com",
+    "mypikpak.net",
+    "api-drive.mypikpak.com",
+    "api-drive.mypikpak.net",
+    "user.mypikpak.com"
+  ],
+  "allowedAuthDomains": [
+    "api-drive.mypikpak.com",
+    "api-drive.mypikpak.net",
+    "user.mypikpak.com"
+  ],
+  "authMethods": [
+    "token",
+    "oauth_loopback",
+    "oauth_manual",
+    "none"
+  ],
+  "credentialBinding": {
+    "mode": "bearer"
+  },
+  "capabilities": [
+    "share_browse",
+    "anonymous_public_media",
+    "temp_staging",
+    "move_to_trash",
+    "oauth_refresh_inject"
+  ],
+  "sha256": "bd314b3e2102467398764a4c669711227b8cbd5254806d0e289d8147ec29feed"
+}

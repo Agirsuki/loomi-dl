@@ -1,0 +1,20 @@
+# Build & release artifacts
+/target
+/dist
+
+# Temporary & backup files
+*.tmp
+*.bak
+
+# Offline signing keys & secrets (never commit)
+*.pkcs8
+*.pem
+*signing-key*
+.env*
+
+# Internal local planning & audit logs
+/docs/specs/
+
+# OS metadata
+.DS_Store
+Thumbs.db

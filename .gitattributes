@@ -1,0 +1,19 @@
+# Lock canonical LF line endings across platforms so plugin SHA-256 and OpenAPI byte checks stay identical.
+* text=auto eol=lf
+
+plugins/** text eol=lf
+docs/protocol/** text eol=lf
+*.rs text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.zip binary
+*.exe binary
+*.pdb binary

@@ -1,0 +1,49 @@
+{
+  "id": "pan123",
+  "name": "123 Cloud Drive",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "123pan.com",
+    "www.123pan.com",
+    "123pan.cn",
+    "www.123pan.cn",
+    "yun.123pan.cn",
+    "api.123278.com",
+    "login.123pan.com",
+    "login.123pan.cn",
+    "user.123pan.cn",
+    "123684.com",
+    "123865.com",
+    "123912.com",
+    "123952.com",
+    "123866.com",
+    "open-api.123pan.com"
+  ],
+  "allowedAuthDomains": [
+    "123pan.com",
+    "www.123pan.com",
+    "123pan.cn",
+    "www.123pan.cn",
+    "yun.123pan.cn",
+    "api.123278.com",
+    "login.123pan.com",
+    "login.123pan.cn",
+    "user.123pan.cn",
+    "open-api.123pan.com"
+  ],
+  "authMethods": [
+    "qr",
+    "token"
+  ],
+  "credentialBinding": {
+    "mode": "bearer"
+  },
+  "capabilities": [
+    "share_browse",
+    "direct_download",
+    "temp_staging",
+    "retained_manual"
+  ],
+  "sha256": "7194a14f41e5b2b211c96ea3942d3ce301ca4044d0b5ab0305277f6f69903f9c"
+}

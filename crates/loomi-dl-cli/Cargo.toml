@@ -1,0 +1,57 @@
+[package]
+name = "loomi-dl-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "loomi-dl"
+path = "src/main.rs"
+
+[[bin]]
+name = "loomi-dl-pack"
+path = "src/bin/loomi_dl_pack.rs"
+
+[dependencies]
+loomi-dl-core.workspace = true
+loomi-dl-plugin.workspace = true
+
+tokio.workspace = true
+tokio-util.workspace = true
+tokio-stream.workspace = true
+futures-util.workspace = true
+async-trait.workspace = true
+
+clap.workspace = true
+axum.workspace = true
+utoipa.workspace = true
+subtle.workspace = true
+rand.workspace = true
+hex.workspace = true
+ring.workspace = true
+semver.workspace = true
+zip.workspace = true
+sha2.workspace = true
+base64.workspace = true
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+url.workspace = true
+uuid.workspace = true
+
+[build-dependencies]
+sha2.workspace = true
+hex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+reqwest.workspace = true
+wiremock.workspace = true
+tempfile.workspace = true
+librqbit.workspace = true
+sha2.workspace = true
+zip.workspace = true

@@ -1,0 +1,30 @@
+{
+  "id": "gofile",
+  "name": "Gofile",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "gofile.io",
+    "api.gofile.io"
+  ],
+  "allowedAuthDomains": [
+    "gofile.io",
+    "api.gofile.io"
+  ],
+  "authMethods": [
+    "token",
+    "none"
+  ],
+  "credentialBinding": {
+    "mode": "bearer",
+    "protectedCookieNames": [
+      "accountToken"
+    ]
+  },
+  "capabilities": [
+    "share_browse",
+    "direct_download",
+    "anonymous_download"
+  ],
+  "sha256": "dbd5fef094d4f8ce0ca6cbaa13947a6a0b833f1d7ced4fcb6cf8185126fd80ac"
+}

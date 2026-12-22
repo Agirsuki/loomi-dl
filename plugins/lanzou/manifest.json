@@ -1,0 +1,58 @@
+{
+  "id": "lanzou",
+  "name": "Lanzou",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "lanzoua.com",
+    "lanzoub.com",
+    "lanzouc.com",
+    "lanzoud.com",
+    "lanzoue.com",
+    "lanzouf.com",
+    "lanzoug.com",
+    "lanzouh.com",
+    "lanzoui.com",
+    "lanzouj.com",
+    "lanzouk.com",
+    "lanzoul.com",
+    "lanzoum.com",
+    "lanzoun.com",
+    "lanzouo.com",
+    "lanzoup.com",
+    "lanzouq.com",
+    "lanzour.com",
+    "lanzous.com",
+    "lanzout.com",
+    "lanzouu.com",
+    "lanzouv.com",
+    "lanzouw.com",
+    "lanzoux.com",
+    "lanzouy.com",
+    "lanzouz.com",
+    "lanzou.com",
+    "lanzn.com",
+    "lanzo.com",
+    "woozooo.com",
+    "w1.lanzn.com",
+    "www.lanzoux.com",
+    "wwww.lanzoux.com",
+    "pc.woozooo.com",
+    "up.woozooo.com",
+    "lanrar.com",
+    "baidupan.com"
+  ],
+  "allowedAuthDomains": [],
+  "authMethods": [
+    "none"
+  ],
+  "credentialBinding": {
+    "mode": "none"
+  },
+  "capabilities": [
+    "share_browse",
+    "direct_download",
+    "anonymous_download"
+  ],
+  "sha256": "653f887767a67f1597b3d8f856bae72d11a1f67e5fe9ec405fab14f50c6e6838"
+}

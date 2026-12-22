@@ -1,0 +1,38 @@
+{
+  "id": "quark",
+  "name": "Quark Cloud Drive",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "pan.quark.cn",
+    "drive-pc.quark.cn",
+    "uop.quark.cn",
+    "su.quark.cn",
+    "pds.quark.cn",
+    "drive.quark.cn"
+  ],
+  "allowedAuthDomains": [
+    "pan.quark.cn",
+    "drive-pc.quark.cn",
+    "pds.quark.cn",
+    "drive.quark.cn"
+  ],
+  "authMethods": [
+    "qr",
+    "token"
+  ],
+  "credentialBinding": {
+    "mode": "cookie",
+    "protectedCookieNames": [
+      "__pus",
+      "__puus"
+    ]
+  },
+  "capabilities": [
+    "share_browse",
+    "direct_download",
+    "temp_staging",
+    "auto_cleanup_staging"
+  ],
+  "sha256": "248bb6b6562a38390cd144a2ad08e66a94afc61f3195394829a75c3bf827143b"
+}

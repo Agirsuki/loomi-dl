@@ -1,0 +1,32 @@
+{
+  "id": "pixeldrain",
+  "name": "Pixeldrain",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "pixeldrain.com",
+    "www.pixeldrain.com",
+    "pixeldrain.net",
+    "pixeldrain.dev",
+    "pixeldra.in"
+  ],
+  "allowedAuthDomains": [
+    "pixeldrain.com",
+    "pixeldrain.net",
+    "pixeldrain.dev",
+    "pixeldra.in"
+  ],
+  "authMethods": [
+    "token",
+    "none"
+  ],
+  "credentialBinding": {
+    "mode": "bearer"
+  },
+  "capabilities": [
+    "share_browse",
+    "direct_download",
+    "anonymous_download"
+  ],
+  "sha256": "458c1364828cd1a507f54f49e1ad3912ea69638f141f253e1df6c229d732e8f8"
+}

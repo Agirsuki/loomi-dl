@@ -1,0 +1,23 @@
+{
+  "id": "mediafire",
+  "name": "Mediafire",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "allowedDomains": [
+    "mediafire.com",
+    "www.mediafire.com"
+  ],
+  "allowedAuthDomains": [],
+  "authMethods": [
+    "none"
+  ],
+  "credentialBinding": {
+    "mode": "none"
+  },
+  "capabilities": [
+    "share_browse",
+    "direct_download",
+    "anonymous_download"
+  ],
+  "sha256": "9ce7677a3fd238b8dc605e67eea9ddc4d029338f95d99587cf4d8bf6039e42d2"
+}
