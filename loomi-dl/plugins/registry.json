@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "generatedAt": "2026-12-22T14:09:38Z",
+  "expiresAt": "2027-12-22T14:09:38Z",
+  "keyId": "567f7b0d481c4a1a",
+  "plugins": [
+    {
+      "id": "alipan",
+      "name": "Alipan",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "9efccb6e94fa4590ef3f72348a8e27c2beab6a93b2eb745a5f355f37d959ed6b",
+      "zipSha256": "677d2ed7b166d8dbed73a20c295d154d5d119da9260d25f5936bd98bf9ec4d3c",
+      "zipSizeBytes": 6719,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/alipan-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/alipan-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/alipan-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "baidu",
+      "name": "Baidu Netdisk",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "86b6a57c16d1fe172d4cf897fef6ebbe205877da959ff06370a1a2fae24c66ed",
+      "zipSha256": "4c0f1f05e967e4bb1c5c36d47f3c43f6e5df21db0d42e6afd0acb3365ed87d86",
+      "zipSizeBytes": 8743,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/baidu-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/baidu-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/baidu-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "buzzheavier",
+      "name": "Buzzheavier",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "0dfd14a461c29ae51bbcf9909b66e7edb740568dd94f64ca6600485b06e329a9",
+      "zipSha256": "88b05df2ebeda11934ef78309fef486aafd8c2f98b8a4fd8acf40a9e32229177",
+      "zipSizeBytes": 2681,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/buzzheavier-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/buzzheavier-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/buzzheavier-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "gofile",
+      "name": "Gofile",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "dbd5fef094d4f8ce0ca6cbaa13947a6a0b833f1d7ced4fcb6cf8185126fd80ac",
+      "zipSha256": "5221e02eaeb99a35c70995285aa9dd3775738e7b795b94192ec000ce9ac7ce24",
+      "zipSizeBytes": 4826,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/gofile-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/gofile-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/gofile-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "lanzou",
+      "name": "Lanzou",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "653f887767a67f1597b3d8f856bae72d11a1f67e5fe9ec405fab14f50c6e6838",
+      "zipSha256": "7b0045c6f9f2f06145888c80cab316b06645ba39758e03eaf4573caad56d8a5f",
+      "zipSizeBytes": 6137,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/lanzou-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/lanzou-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/lanzou-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "mediafire",
+      "name": "Mediafire",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "9ce7677a3fd238b8dc605e67eea9ddc4d029338f95d99587cf4d8bf6039e42d2",
+      "zipSha256": "3b24223f170a7393d9dc02bcd8894ee13043f3b93fbb3e3b4c5c5b360cb95ffc",
+      "zipSizeBytes": 3219,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/mediafire-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/mediafire-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/mediafire-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "mega",
+      "name": "Mega",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "fb54e9d3c2dbbaaa645a0a5720b2983c28af2cf18040742063cc7992e92cb5c7",
+      "zipSha256": "c783fa476b09aaef4f24bda981e51a15156455ea50067e0d4c66e84d43573246",
+      "zipSizeBytes": 5299,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/mega-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/mega-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/mega-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "pan123",
+      "name": "123 Cloud Drive",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "7194a14f41e5b2b211c96ea3942d3ce301ca4044d0b5ab0305277f6f69903f9c",
+      "zipSha256": "2d0467685d3bf84579bf3598e9fb803ef89ccfed4e9c9518f1ccb02a813fcd45",
+      "zipSizeBytes": 10250,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/pan123-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/pan123-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/pan123-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "pikpak",
+      "name": "PikPak",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "bd314b3e2102467398764a4c669711227b8cbd5254806d0e289d8147ec29feed",
+      "zipSha256": "8127272893c67fb1ab60f99896bb129147b425af31ff6a435198506221381226",
+      "zipSizeBytes": 11302,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/pikpak-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/pikpak-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/pikpak-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "pixeldrain",
+      "name": "Pixeldrain",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "458c1364828cd1a507f54f49e1ad3912ea69638f141f253e1df6c229d732e8f8",
+      "zipSha256": "63788abad06f620227613bc08223ab613a52b178635960565df958a74e71ea21",
+      "zipSizeBytes": 3315,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/pixeldrain-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/pixeldrain-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/pixeldrain-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "quark",
+      "name": "Quark Cloud Drive",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "248bb6b6562a38390cd144a2ad08e66a94afc61f3195394829a75c3bf827143b",
+      "zipSha256": "cae7a43a22ea59e6cefab3afb2a9b6d719fffa8dbd8a3f2eed6eeb702a2260d8",
+      "zipSizeBytes": 8321,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/quark-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/quark-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/quark-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "uc",
+      "name": "Uc",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "cf925424f385b1d81089a9f25eefb8a358ba59f7680f4c9d2c8c485add651226",
+      "zipSha256": "e7fbea9ede974f99867a85cbf5a0e3f4738da4a4a867236042fbf0d490260527",
+      "zipSizeBytes": 5715,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/uc-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/uc-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/uc-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "xunlei",
+      "name": "Xunlei",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minCoreVersion": "0.1.0",
+      "pluginJsSha256": "f500a04442c07d398c1282d5b4c2b231038a9b9a9f8cacab934d309ce4ccd50b",
+      "zipSha256": "5a00a87be57f00ba961a6a048b98aa08ce98a771adb9efd339d83b540072ac23",
+      "zipSizeBytes": 10093,
+      "urls": [
+        "https://updates.loomistudio.dev/loomi-dl/plugins/xunlei-1.0.0.zip",
+        "https://github.com/Agirsuki/loomi-dl/releases/download/plugins-r1/xunlei-1.0.0.zip",
+        "https://agirsuki.github.io/loomi-dl/loomi-dl/plugins/xunlei-1.0.0.zip"
+      ]
+    }
+  ]
+}
