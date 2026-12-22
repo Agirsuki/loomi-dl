@@ -46,6 +46,22 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install FFmpeg for HLS/DASH tests
+        run: |
+          choco install ffmpeg --no-progress -y
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed installing ffmpeg via Chocolatey (exit $LASTEXITCODE)"
+          }
+          $chocoBin = 'C:\ProgramData\chocolatey\bin'
+          if (Test-Path -LiteralPath $chocoBin) {
+            $env:PATH = "$chocoBin;$env:PATH"
+            Add-Content -Path $env:GITHUB_PATH -Value $chocoBin
+          }
+          ffmpeg -version
+          if ($LASTEXITCODE -ne 0) {
+            throw "ffmpeg is not callable after installation"
+          }
+
       - name: Verify tag matches workspace Cargo.toml version
         run: |
           $tag = $env:GITHUB_REF_NAME
@@ -70,7 +86,15 @@ jobs:
         run: cargo check --workspace --tests --locked
 
       - name: Run workspace test suite
-        run: cargo test --workspace --locked
+        run: |
+          cargo test --workspace --exclude loomi-dl-cli --locked
+          if ($LASTEXITCODE -ne 0) { throw "Workspace core/plugin tests failed ($LASTEXITCODE)" }
+          cargo test --locked -p loomi-dl-cli --bins
+          if ($LASTEXITCODE -ne 0) { throw "CLI unit tests failed ($LASTEXITCODE)" }
+          cargo test --locked -p loomi-dl-cli --test e2e_cli_pipe_serve -- --test-threads=1
+          if ($LASTEXITCODE -ne 0) { throw "CLI pipe/serve E2E tests failed ($LASTEXITCODE)" }
+          cargo test --locked -p loomi-dl-cli --test e2e_transfers --test e2e_plugins_accounts
+          if ($LASTEXITCODE -ne 0) { throw "CLI transfer/plugin E2E tests failed ($LASTEXITCODE)" }
 
       - name: Verify 13 official plugins JS syntax and SHA-256
         run: |
